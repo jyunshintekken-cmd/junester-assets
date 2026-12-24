@@ -1,0 +1,19 @@
+{
+  "version": "20261224-1",
+  "announcement": {
+    "enabled": true,
+    "image": "ads/junester-start.webp",
+    "href": "https://sites.google.com/view/junester",
+    "alt": "JUNESTER はじめよう！",
+    "version": "20261224-1"
+  },
+  "cards": {
+    "tekken": { "image": "cards/tekken.webp", "version": "20261224-1" }
+  },
+  "stamps": {
+    "s1": { "image": "stamps/s1.webp", "version": "20261224-1" },
+    "s2": { "image": "stamps/s2.webp", "version": "20261224-1" },
+    "s3": { "image": "stamps/s3.webp", "version": "20261224-1" },
+    "s4": { "image": "stamps/s4.webp", "version": "20261224-1" }
+  }
+}
